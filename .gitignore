@@ -4,5 +4,7 @@ build/
 .gea/
 .DS_Store
 
-# Elecrow upstream factory source checkout
+# Elecrow upstream checkouts (vendor reference code, not ours)
 /1.46/vendor/
+/5.0/
+/5.0-s3/

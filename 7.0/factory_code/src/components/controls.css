@@ -107,6 +107,7 @@
   border-radius: 6px;
   background-color: #ffffff;
   border-width: 1px;
+  border-style: solid;
   border-color: #e0e0e0;
   font-size: 14px;
 }
@@ -126,6 +127,7 @@
   width: 22px;
   height: 22px;
   border-width: 2px;
+  border-style: solid;
   border-radius: 5px;
 }
 
@@ -168,6 +170,7 @@
   padding: 11px;
   background-color: #ffffff;
   border-width: 2px;
+  border-style: solid;
   border-color: #e0e0e0;
   border-radius: 10px;
   font-size: 16px;
@@ -199,6 +202,7 @@
   padding: 12px 2px;
   background-color: #ffffff;
   border-width: 2px;
+  border-style: solid;
   border-color: #e0e0e0;
   border-radius: 10px;
 }

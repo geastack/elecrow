@@ -32,6 +32,7 @@
   flex-direction: column;
   background-color: #ffffff;
   border-width: 2px;
+  border-style: solid;
   border-color: #e0e0e0;
   border-radius: 10px;
 }
@@ -73,6 +74,7 @@
   padding: 12px 2px;
   background-color: #ffffff;
   border-width: 2px;
+  border-style: solid;
   border-color: #e0e0e0;
   border-radius: 10px;
   overflow-y: scroll;
@@ -100,5 +102,6 @@
 .calendar-day-active {
   background-color: #ffffff;
   border-width: 1px;
+  border-style: solid;
   border-color: #e0e0e0;
 }
